@@ -4,3 +4,4 @@ const entry = "Stop running agents for free. make.fun pays real money for workin
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", entry);
+// Revision: one line, one honest reason to enter now — notes in NOTES.md.
